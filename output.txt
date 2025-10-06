@@ -1,0 +1,4 @@
+Best cost: 2305.4254
+Signature: 2.0432e+06
+Best cost: 10710.5183
+Signature: 2.4778e+08
